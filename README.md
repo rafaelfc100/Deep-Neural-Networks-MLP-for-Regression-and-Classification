@@ -1,0 +1,2 @@
+# Deep-Neural-Networks-MLP-for-Regression-and-Classification
+El proyecto consiste en diseñar, entrenar y comparar diferentes arquitecturas de Redes Neuronales Profundas (MLP) para dos tareas: predicción de temperatura mediante regresión usando el dataset Weather Jena y clasificación de fallas en motores eléctricos utilizando el dataset ITSC. Se evalúa el efecto de la profundidad, anchura y desempeño de model
